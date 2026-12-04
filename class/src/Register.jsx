@@ -11,7 +11,7 @@ class Register extends React.Component {
         <h1>REGISTER</h1>
         <input type="text" name="name" placeholder="NAME" /><br/>
         <input type="password" name="password" placeholder="PASSWORD" /><br/>
-        <input type="email" name="email" placeholder="EMAIL" /><br/>
+        <input type="email" name="email" placeholder="EMAIL ID" /><br/>
 
         <button onClick={()=>{this.props.checklogin()}}>LOGIN</button>
         <button>REGISTER</button>
