@@ -13,7 +13,7 @@ class Onchange extends React.Component {
 render(){
     return(
     <div>
-        <input type="text" name="name" placeholder="Enter Name" onChange={this.handlechange} />
+        <input type="text" name="name" placeholder="Enter your Name" onChange={this.handlechange} />
     </div>
     )
   }
